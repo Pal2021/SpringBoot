@@ -1,0 +1,4 @@
+docker run -d --name kafdrop \
+  -p 9000:9000 \
+  -e KAFKA_BROKERCONNECT=localhost:9092 \
+  obsidiandynamics/kafdrop
